@@ -12,10 +12,9 @@
 
 {{ content }}
 
-{% if site.luma_url != "" or site.signal_url != "" or site.email != "" %}
+{% if site.signal_url != "" or site.email != "" %}
 <h2>Get involved</h2>
 <ul>
-{% if site.luma_url != "" %}<li>Events: <a href="{{ site.luma_url }}">{{ site.luma_url }}</a></li>{% endif %}
 {% if site.signal_url != "" %}<li>Signal group: <a href="{{ site.signal_url }}">join</a></li>{% endif %}
 {% if site.email != "" %}<li>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
 </ul>

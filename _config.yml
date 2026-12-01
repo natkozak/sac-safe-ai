@@ -5,8 +5,8 @@ title: "SAC-SAI"
 full_name: "a Sacramento Hub for Safe AI"
 description: "There should be an AI safety community in Sacramento."
 
-# Links shown under "Get involved" (full URLs, keep the quotes)
-luma_url: ""      # e.g. "https://lu.ma/your-calendar"
+# Links (full URLs, keep the quotes)
+luma_url: "https://luma.com/sac-sai"
 signal_url: ""
 email: ""
 
