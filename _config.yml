@@ -1,0 +1,21 @@
+# ─────────────────────────────────────────────────────────────
+#  Site settings. Edit the values on the right of the colons.
+#  Leave a link blank ("") to hide its button on the site.
+# ─────────────────────────────────────────────────────────────
+
+title: "SAC-SAI"
+full_name: "Sacramento Hub for Safe AI"
+tagline: "A local community for people working on AI safety in and around Sacramento."
+description: "SAC-SAI is a community for people working on AI safety in and around Sacramento: regular dinners, local organizers, and a network of people who care about safe AI."
+
+# Links (paste full URLs, keep the quotes)
+luma_url: ""        # Luma calendar, e.g. "https://lu.ma/your-calendar"
+discord_url: "https://discord.gg/eg5Sewa7Z"
+signal_url: ""      # Signal group invite link, if you want it public
+email: ""           # e.g. "hello@sac-safe.ai"
+
+# ─── You shouldn't need to touch anything below this line ───
+url: "https://sac-safe.ai"
+markdown: kramdown
+exclude:
+  - README.md
