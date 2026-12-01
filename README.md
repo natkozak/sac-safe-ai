@@ -9,9 +9,9 @@ Everything can be edited in the GitHub web interface: open a file, click the pen
 | To change... | Edit this file |
 |---|---|
 | Page text (sections, upcoming events) | `index.md` (Markdown: `## Heading`, `**bold**`, `- bullet`, `[link text](https://...)`) |
-| Name, tagline, Luma / Discord / Signal / email links | `_config.yml` (a blank `""` link hides its button) |
+| Name, Luma / Signal / email links | `_config.yml` (a blank `""` link hides it) |
 | Colors and fonts | `assets/style.css` |
-| Page structure (header, buttons, footer) | `_layouts/default.html` |
+| Page structure | `_layouts/default.html` |
 
 ## One-time setup
 

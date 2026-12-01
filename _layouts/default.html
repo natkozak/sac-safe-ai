@@ -1,45 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title }}: {{ site.full_name }}</title>
-  <meta name="description" content="{{ site.description }}">
-  <meta property="og:title" content="{{ site.title }}: {{ site.full_name }}">
-  <meta property="og:description" content="{{ site.description }}">
-  <meta property="og:url" content="{{ site.url }}">
-  <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%231f3a2e'/><path d='M16 6 L26 24 H6 Z' fill='none' stroke='%23e8b04a' stroke-width='2.5' stroke-linejoin='round'/></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title }}: {{ site.full_name }}</title>
+<meta name="description" content="{{ site.description }}">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
-  <header class="hero">
-    <div class="wrap">
-      <p class="eyebrow">{{ site.full_name }}</p>
-      <h1>{{ site.title }}</h1>
-      <p class="tagline">{{ site.tagline }}</p>
-      <nav class="cta">
-        {% if site.luma_url != "" %}<a class="btn primary" href="{{ site.luma_url }}">See upcoming events</a>{% endif %}
-        {% if site.discord_url != "" %}<a class="btn" href="{{ site.discord_url }}">Join the Discord</a>{% endif %}
-        {% if site.signal_url != "" %}<a class="btn" href="{{ site.signal_url }}">Join the Signal group</a>{% endif %}
-      </nav>
-    </div>
-  </header>
+<h1>{{ site.title }}: {{ site.full_name }}</h1>
 
-  <main class="wrap content">
-    {{ content }}
-  </main>
+{{ content }}
 
-  <footer class="wrap footer">
-    <p>
-      {{ site.title }} · Sacramento, California
-      {% if site.email != "" %} · <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
-      {% if site.luma_url != "" %} · <a href="{{ site.luma_url }}">Events</a>{% endif %}
-      {% if site.discord_url != "" %} · <a href="{{ site.discord_url }}">Discord</a>{% endif %}
-    </p>
-  </footer>
+{% if site.luma_url != "" or site.signal_url != "" or site.email != "" %}
+<h2>Get involved</h2>
+<ul>
+{% if site.luma_url != "" %}<li>Events: <a href="{{ site.luma_url }}">{{ site.luma_url }}</a></li>{% endif %}
+{% if site.signal_url != "" %}<li>Signal group: <a href="{{ site.signal_url }}">join</a></li>{% endif %}
+{% if site.email != "" %}<li>Email: <a href="mailto:{{ site.email }}">{{ site.email }}</a></li>{% endif %}
+</ul>
+{% endif %}
 </body>
 </html>
