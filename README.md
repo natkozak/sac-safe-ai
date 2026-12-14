@@ -1,10 +1,9 @@
 # sac-safe.ai
 
-Website for SAC-SAI, a Sacramento hub for safe AI. Served by GitHub Pages at https://sac-safe.ai.
+Website for SAC-SAI, a Sacramento hub for safe AI. Served by GitHub Pages at https://sacsafe.ai.
 
 ## Editing (no setup needed)
 
-Everything can be edited in the GitHub web interface: open a file, click the pencil icon, edit, then **Commit changes**. The live site updates about a minute later.
 
 | To change... | Edit this file |
 |---|---|
@@ -15,8 +14,8 @@ Everything can be edited in the GitHub web interface: open a file, click the pen
 ## One-time setup
 
 1. **Settings → Pages → Build and deployment**: Source = *Deploy from a branch*, Branch = `main`, folder `/ (root)`. Save.
-2. **Settings → Pages → Custom domain**: should already show `sac-safe.ai` (from the `CNAME` file).
-3. **DNS for sac-safe.ai** at the domain registrar:
+2. **Settings → Pages → Custom domain**: should already show `sacsafe.ai` (from the `CNAME` file).
+3. **DNS for sacsafe.ai** at the domain registrar:
 
    | Type | Host | Value |
    |---|---|---|
@@ -32,7 +31,6 @@ Everything can be edited in the GitHub web interface: open a file, click the pen
 
    Delete any existing "parking" A/CNAME records on `@` and `www` first.
 4. Once DNS has propagated (minutes to a few hours), go back to **Settings → Pages** and tick **Enforce HTTPS**.
-5. **sacramento-safe.ai**: GitHub Pages serves one custom domain per repo, so set this one up as a **301 URL redirect / forwarding** to `https://sac-safe.ai` in the registrar's dashboard.
 
 ## Preview locally (optional)
 
