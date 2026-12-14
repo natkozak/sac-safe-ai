@@ -1,4 +1,4 @@
-# sac-safe.ai
+# sacsafe.ai
 
 Website for SAC-SAI, a Sacramento hub for safe AI. Served by GitHub Pages at https://sacsafe.ai.
 
