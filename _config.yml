@@ -11,6 +11,11 @@ luma_calendar_id: "cal-ycmFiVoeiaOcgVT"  # for the embedded event list
 signal_url: ""
 email: ""
 
+# Mailing list signup form. Paste the form endpoint URL from your form
+# service (e.g. Formspree: "https://formspree.io/f/xxxxxxx"). It receives
+# fields: name, email, zip. Leave blank ("") to hide the form.
+mailing_list_action: ""
+
 # Don't need to touch below this line
 url: "https://sacsafe.ai"
 markdown: kramdown
