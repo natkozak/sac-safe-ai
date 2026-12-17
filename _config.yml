@@ -10,6 +10,8 @@ luma_url: "https://luma.com/sac-sai"
 luma_calendar_id: "cal-ycmFiVoeiaOcgVT"  # for the embedded event list
 signal_url: ""
 email: ""
+# Google Form for the signup section (the form's /viewform link). Blank hides the section.
+signup_form_url: "https://docs.google.com/forms/d/e/1FAIpQLSdyImNxE0y_RW0Roeij8YRpZRaOTGJc1qI8yx3eFb1EQ-UaLQ/viewform"
 
 # Don't need to touch below this line
 url: "https://sacsafe.ai"
